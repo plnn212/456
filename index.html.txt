@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projem</title>
+  <!-- CSS dosyan varsa bağla -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Merhaba, proje Vercel’de çalışıyor!</h1>
+  <!-- JS dosyan varsa bağla -->
+  <script src="script.js"></script>
+</body>
+</html>
